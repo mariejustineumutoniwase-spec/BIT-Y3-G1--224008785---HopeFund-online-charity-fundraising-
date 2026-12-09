@@ -41,6 +41,7 @@ online_charity_fundraising5/
 │
 ├── config/
 │   ├── database.php
+        Seed.sql
 │   └── schema.sql
 │
 ├── php/
@@ -53,6 +54,9 @@ online_charity_fundraising5/
 │
 ├── public/
 │   ├── login.html
+         register.html
+         test.php
+          contact-succes.php
 │   ├── campaigns.php
 │   ├── campaign-details.php
 │   ├── contact.php
@@ -61,6 +65,8 @@ online_charity_fundraising5/
 ├── css/
 ├── js/
 └── README.md
+    er_diagram.md
+     testing_plan.md
 ```
 
 Note: This is a simplified project structure. The actual folders may contain additional files.
