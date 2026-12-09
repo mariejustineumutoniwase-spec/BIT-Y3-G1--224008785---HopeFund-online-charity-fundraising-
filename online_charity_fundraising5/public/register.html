@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HopeFund | Register</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <style>
+        /* REGISTER PAGE LAYOUT */
+        body.register-auth-page {
+            min-height: 100vh;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            background:
+                linear-gradient(rgba(12, 35, 28, 0.65), rgba(12, 35, 28, 0.70)),
+                url("../images/admin-background.jpg") center center / cover fixed no-repeat;
+        }
+
+        body.register-auth-page header {
+            position: relative;
+            z-index: 5;
+            width: 100%;
+        }
+
+        body.register-auth-page .register-main {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 45px 20px;
+        }
+
+        /* REGISTER FORM CARD */
+        body.register-auth-page .register-container {
+            width: 100%;
+            max-width: 460px;
+            box-sizing: border-box;
+            padding: 35px;
+            background: rgba(255, 255, 255, 0.97);
+            border-radius: 16px;
+            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+        }
+
+        body.register-auth-page .register-container h2 {
+            text-align: center;
+            color: #163c32;
+            font-size: 30px;
+            margin-top: 0;
+            margin-bottom: 12px;
+        }
+
+        body.register-auth-page .register-container > p {
+            text-align: center;
+            color: #666;
+            font-size: 16px;
+            margin-bottom: 25px;
+        }
+
+        body.register-auth-page .register-container form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        body.register-auth-page .register-container label {
+            color: #163c32;
+            font-weight: bold;
+            margin-top: 8px;
+        }
+
+        body.register-auth-page .register-container input,
+        body.register-auth-page .register-container select {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 13px 15px;
+            border: 1px solid #d5dfd9;
+            border-radius: 8px;
+            font-size: 16px;
+            background: #ffffff;
+            color: #222;
+        }
+
+        body.register-auth-page .register-container input:focus,
+        body.register-auth-page .register-container select:focus {
+            outline: none;
+            border-color: #159b73;
+            box-shadow: 0 0 0 3px rgba(21, 155, 115, 0.12);
+        }
+
+        body.register-auth-page .register-container button {
+            width: 100%;
+            padding: 14px;
+            margin-top: 15px;
+            border: none;
+            border-radius: 8px;
+            background: #159b73;
+            color: #ffffff;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        body.register-auth-page .register-container button:hover {
+            background: #117d5d;
+        }
+
+        body.register-auth-page .register-container .login-link {
+            text-align: center;
+            margin-top: 22px;
+            color: #555;
+        }
+
+        body.register-auth-page .register-container .login-link a {
+            color: #159b73;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        body.register-auth-page .register-container .login-link a:hover {
+            text-decoration: underline;
+        }
+
+        body.register-auth-page footer {
+            position: relative;
+            width: 100%;
+            box-sizing: border-box;
+            margin-top: auto;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            body.register-auth-page .register-main {
+                padding: 25px 15px;
+            }
+
+            body.register-auth-page .register-container {
+                padding: 25px 20px;
+            }
+
+            body.register-auth-page .register-container h2 {
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body class="register-auth-page">
+
+<header>
+    <nav class="navbar">
+
+        <h2 class="logo">HopeFund</h2>
+
+        <ul class="nav-links">
+            <li><a href="index.php">Home</a></li>
+            <li><a href="campaigns.php">Campaigns</a></li>
+            <li><a href="about.php">About Us</a></li>
+            <li><a href="contact.php">Contact</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="register.html" class="register-btn">Register</a>
+        </div>
+
+    </nav>
+</header>
+
+<main class="register-main">
+
+    <div class="register-container">
+
+        <h2>Create an Account</h2>
+
+        <p>Join HopeFund and make a difference.</p>
+
+        <form action="../php/register.php" method="POST">
+
+            <label for="username">Username</label>
+
+            <input
+                type="text"
+                id="username"
+                name="username"
+                placeholder="Enter your username"
+                minlength="3"
+                maxlength="100"
+                required
+            >
+
+            <label for="email">Email Address</label>
+
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email address"
+                maxlength="150"
+                required
+            >
+
+            <label for="password">Password</label>
+
+            <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Create a password"
+                minlength="8"
+                required
+            >
+
+            <label for="role">Account Role</label>
+
+            <select id="role" name="role" required>
+
+                <option value="">Select your role</option>
+                <option value="donor">Donor</option>
+                <option value="charity">Charity</option>
+
+            </select>
+
+            <button type="submit">Create Account</button>
+
+        </form>
+
+        <p class="login-link">
+            Already have an account?
+            <a href="login.html">Login here</a>
+        </p>
+
+    </div>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 HopeFund. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

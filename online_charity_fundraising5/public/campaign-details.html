@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campaign Details - HopeFund</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">HopeFund</h2>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="campaigns.php">Campaigns</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="register.html" class="register-btn">Register</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Campaign Details -->
+    <section class="details-section">
+
+        <a href="campaigns.php" class="back-link">
+            &larr; Back to Campaigns
+        </a>
+
+        <div class="details-container">
+
+            <div class="details-image">
+                <img
+                    id="detail-image"
+                    src="../images/education.jpg"
+                    alt="Campaign"
+                >
+            </div>
+
+            <div class="details-content">
+
+                <span class="category-tag" id="detail-category">
+                    Education
+                </span>
+
+                <h1 id="detail-title">
+                    Support Children's Education
+                </h1>
+
+                <p id="detail-description">
+                    Help children from vulnerable families access
+                    quality education and learning materials.
+                </p>
+
+                <div class="details-fundraising">
+
+                    <h2 id="detail-raised">0 RWF</h2>
+                    <p>Amount Raised</p>
+
+                    <div class="progress-bar">
+                        <div
+                            class="progress"
+                            id="detail-progress"
+                            style="width: 0%;"
+                        ></div>
+                    </div>
+
+                    <div class="details-amounts">
+                        <span id="detail-target">
+                            Target: 2,000,000 RWF
+                        </span>
+
+                        <span id="detail-percentage">0%</span>
+                    </div>
+
+                </div>
+
+                <div class="campaign-extra">
+
+                    <p>
+                        <strong>Campaign deadline:</strong>
+                        <span id="detail-deadline">31 December 2027</span>
+                    </p>
+
+                    <p>
+                        <strong>Campaign status:</strong>
+                        <span id="detail-status">Active</span>
+                    </p>
+
+                </div>
+
+                <a
+                    href="donate.html"
+                    id="donate-button"
+                    class="donate-btn"
+                >
+                    Donate Now
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>HopeFund</h3>
+        <p>Email: info@hopefund.com</p>
+        <p>Making the world a better place through giving.</p>
+        <p>&copy; 2026 HopeFund. All rights reserved.</p>
+    </footer>
+
+    <!-- Campaign Details JavaScript -->
+    <script src="../js/campaign-details.js"></script>
+
+</body>
+</html>

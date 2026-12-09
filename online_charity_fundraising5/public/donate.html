@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make a Donation - HopeFund</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">HopeFund</h2>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="campaigns.php">Campaigns</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="register.html" class="register-btn">Register</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Donation Form -->
+    <section class="form-section">
+
+        <div class="form-card">
+
+            <h1>Make a Donation</h1>
+
+            <p>Support a cause and make a positive difference.</p>
+
+            <form
+                id="donation-form"
+                action="../php/process-donation.php"
+                method="POST"
+            >
+
+                <!-- Selected Campaign -->
+                <label for="campaign-name">Selected Campaign</label>
+
+                <input
+                    type="text"
+                    id="campaign-name"
+                    readonly
+                    required
+                >
+
+                <!-- Campaign database ID -->
+                <input
+                    type="hidden"
+                    id="campaign-id"
+                    name="campaign_id"
+                >
+
+                <!-- Donor Name -->
+                <label for="donor-name">Your Name</label>
+
+                <input
+                    type="text"
+                    id="donor-name"
+                    name="donor_name"
+                    placeholder="Enter your name"
+                    minlength="2"
+                    maxlength="150"
+                    required
+                >
+
+                <!-- Donation Amount -->
+                <label for="donation-amount">Donation Amount (RWF)</label>
+
+                <input
+                    type="number"
+                    id="donation-amount"
+                    name="amount"
+                    placeholder="Enter amount"
+                    min="100"
+                    step="1"
+                    required
+                >
+
+                <button type="submit" class="main-btn">
+                    Submit Donation
+                </button>
+
+            </form>
+
+            <p id="donation-message" hidden></p>
+
+            <a href="campaigns.php" class="back-link">
+                Back to Campaigns
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>HopeFund</h3>
+        <p>Making the world a better place through giving.</p>
+        <p>&copy; 2026 HopeFund. All rights reserved.</p>
+    </footer>
+
+    <!-- Donation JavaScript -->
+    <script src="../js/donate.js"></script>
+
+</body>
+</html>
