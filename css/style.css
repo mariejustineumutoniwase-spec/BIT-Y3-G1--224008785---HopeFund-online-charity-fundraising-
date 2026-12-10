@@ -1,0 +1,3510 @@
+
+/* =================================
+   GENERAL STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Bookman Old Style", "URW Bookman", serif;
+    background-color: #f8faf9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* =================================
+   NAVIGATION BAR
+================================= */
+
+header {
+    background-color: #183b32;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 7%;
+    width: 100%;
+    gap: 20px;
+}
+
+.logo {
+    color: #63d6a8;
+    font-size: 28px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #63d6a8;
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-buttons a {
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+.login-btn {
+    color: white;
+    border: 1px solid #63d6a8;
+}
+
+.register-btn {
+    background-color: #15966c;
+    color: white;
+}
+
+.register-btn:hover {
+    background-color: #107653;
+}
+
+/* =================================
+   HERO SECTION
+================================= */
+
+.hero {
+    min-height: 450px;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 0, 0, 0.55)
+    ), url("../images/hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 60px 7%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.main-btn {
+    display: inline-block;
+    background-color: #15966c;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+.main-btn:hover {
+    background-color: #107653;
+}
+
+/* =================================
+   CAMPAIGN SECTION
+================================= */
+
+.campaigns {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.campaigns h2,
+.about h2 {
+    font-size: 30px;
+    color: #15966c;
+    margin-bottom: 10px;
+}
+
+.section-description {
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.campaign-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.campaign-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    text-align: left;
+    transition: transform 0.3s ease;
+}
+
+.campaign-card:hover {
+    transform: translateY(-5px);
+}
+
+.campaign-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.campaign-info {
+    padding: 20px;
+}
+
+.campaign-info h3 {
+    color: #15966c;
+    margin-bottom: 10px;
+}
+
+.campaign-info p {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.donate-btn {
+    display: inline-block;
+    background-color: #15966c;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    margin-top: 10px;
+    transition: 0.3s ease;
+}
+
+.donate-btn:hover {
+    background-color: #107653;
+}
+
+/* =================================
+   ABOUT SECTION
+================================= */
+
+.about {
+    background-color: #eaf6f0;
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.about p {
+    max-width: 800px;
+    margin: 15px auto 0;
+    color: #555;
+    font-size: 17px;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    background-color: #183b32;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer h3 {
+    color: #63d6a8;
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin: 7px 0;
+}
+
+/* =================================
+   INNER PAGE SPACING
+================================= */
+
+.page-section {
+    padding: 70px 10%;
+    min-height: 400px;
+}
+
+.page-section h2 {
+    margin-top: 25px;
+}
+
+/* =================================
+   LOGIN AND REGISTRATION FORMS
+================================= */
+
+.form-section {
+    min-height: 600px;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f1f7f4;
+}
+
+.form-card {
+    width: 100%;
+    max-width: 480px;
+    background: white;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+}
+
+.form-card h2 {
+    color: #15966c;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.form-card > p {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #666;
+}
+
+.form-card label {
+    display: block;
+    margin: 15px 0 5px;
+    font-weight: bold;
+}
+
+.form-card input,
+.form-card select,
+.form-card textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.form-card textarea {
+    resize: vertical;
+}
+
+.form-card button {
+    width: 100%;
+    padding: 13px;
+    background: #15966c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin: 20px 0;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.form-card button:hover {
+    background: #107653;
+}
+
+.form-card a {
+    color: #15966c;
+    text-decoration: none;
+}
+
+.form-card a:hover {
+    text-decoration: underline;
+}
+
+/* =================================
+   CAMPAIGN PAGE BANNER
+================================= */
+
+.campaign-banner {
+    background: linear-gradient(135deg, #15966c, #183b32);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.campaign-banner h1 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.campaign-banner p {
+    font-size: 17px;
+}
+
+/* =================================
+   CAMPAIGN PAGE
+================================= */
+
+.campaign-page {
+    padding: 60px 7%;
+    text-align: center;
+}
+
+.campaign-page h2 {
+    color: #15966c;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+/* SEARCH AND FILTER */
+
+.campaign-tools {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 30px auto;
+    max-width: 750px;
+}
+
+.campaign-tools input,
+.campaign-tools select {
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.campaign-tools input {
+    flex: 1;
+}
+
+.campaign-tools select {
+    min-width: 180px;
+}
+
+/* CAMPAIGN CARDS */
+
+.campaign-page .campaign-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    text-align: left;
+}
+
+.category-tag {
+    display: inline-block;
+    background: #e3f5ec;
+    color: #15966c;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.fundraising-details {
+    margin-top: 15px;
+}
+
+.fundraising-details p {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+/* PROGRESS BAR */
+
+.progress-bar {
+    height: 10px;
+    background: #e5e5e5;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 12px;
+}
+
+.progress {
+    height: 100%;
+    background: #15966c;
+    border-radius: 20px;
+}
+
+.progress-text {
+    color: #15966c !important;
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 7px;
+}
+
+/* NO CAMPAIGNS MESSAGE */
+
+.no-campaigns {
+    color: #777;
+    padding: 30px;
+}
+
+/* =================================
+   CAMPAIGN DETAILS PAGE
+================================= */
+
+.details-section {
+    padding: 50px 7%;
+    background: #f8faf9;
+    min-height: 600px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 30px;
+    color: #15966c;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.details-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.details-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.details-content h1 {
+    color: #183b32;
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.details-content > p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.details-fundraising {
+    background: #f1f7f4;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.details-fundraising h2 {
+    color: #15966c;
+    font-size: 28px;
+}
+
+.details-fundraising p {
+    color: #666;
+}
+
+.details-amounts {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #555;
+}
+
+.campaign-extra {
+    margin: 20px 0;
+}
+
+.campaign-extra p {
+    margin-bottom: 12px;
+}
+
+.details-content .donate-btn {
+    padding: 13px 30px;
+}
+
+/* =================================
+   REGISTRATION PAGE
+================================= */
+
+.register-page {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+    background-color: #f8faf9;
+}
+
+.register-container {
+    width: 100%;
+    max-width: 450px;
+    padding: 35px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.register-container h2 {
+    color: #183b32;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.register-container > p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.register-container label {
+    display: block;
+    margin-bottom: 7px;
+    color: #183b32;
+    font-weight: bold;
+}
+
+.register-container input,
+.register-container select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #d5ded9;
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: #ffffff;
+}
+
+.register-container input:focus,
+.register-container select:focus {
+    outline: none;
+    border-color: #15966c;
+}
+
+.register-container button {
+    width: 100%;
+    padding: 13px;
+    background-color: #15966c;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.register-container button:hover {
+    background-color: #183b32;
+}
+
+.register-container .login-link {
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+.register-container .login-link a {
+    color: #15966c;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register-container .login-link a:hover {
+    text-decoration: underline;
+}
+
+/* =================================
+   ABOUT US PAGE
+================================= */
+
+.about-page {
+    padding: 70px 8%;
+    background-color: #f8faf9;
+}
+
+.about-hero {
+    text-align: center;
+    background: linear-gradient(135deg, #15966c, #183b32);
+    color: white;
+    padding: 65px 20px;
+    border-radius: 10px;
+}
+
+.about-hero h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.about-content {
+    max-width: 950px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.about-content h2 {
+    color: #15966c;
+    margin: 25px 0 10px;
+}
+
+.about-content p {
+    color: #555;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.about-values {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.value-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
+
+.value-card h3 {
+    color: #15966c;
+    margin-bottom: 10px;
+}
+
+/* =================================
+   CONTACT PAGE
+================================= */
+
+.contact-page {
+    padding: 60px 7%;
+    background-color: #f8faf9;
+}
+
+.contact-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.contact-heading h1 {
+    color: #183b32;
+    font-size: 35px;
+}
+
+.contact-heading p {
+    color: #666;
+    margin-top: 10px;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.contact-info,
+.contact-form {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
+
+.contact-info h2,
+.contact-form h2 {
+    color: #15966c;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    margin-bottom: 18px;
+    color: #555;
+}
+
+.contact-form label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.contact-form textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 5px;
+    background: #15966c;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background: #107653;
+}
+
+/* =================================
+   LOGIN PAGE
+================================= */
+
+.login-page {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+    background-color: #f1f7f4;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 430px;
+    background: white;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+}
+
+.login-container h2 {
+    text-align: center;
+    color: #183b32;
+    margin-bottom: 10px;
+}
+
+.login-container > p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.login-container label {
+    display: block;
+    margin: 15px 0 6px;
+    font-weight: bold;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 22px;
+    background: #15966c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.login-container button:hover {
+    background: #107653;
+}
+
+/* =================================
+   USER DASHBOARD
+================================= */
+
+.dashboard-section {
+    min-height: 75vh;
+    padding: 60px 7%;
+    background: #f8faf9;
+}
+
+.dashboard-welcome {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.dashboard-welcome h1 {
+    color: #183b32;
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.dashboard-welcome p {
+    color: #666;
+}
+
+.dashboard-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.dashboard-card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,.07);
+}
+
+.dashboard-card h2 {
+    color: #15966c;
+    margin-bottom: 18px;
+}
+
+.dashboard-card p {
+    color: #555;
+    margin-bottom: 12px;
+    line-height: 1.7;
+}
+
+.dashboard-btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 11px 20px;
+    background: #15966c;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.dashboard-btn:hover {
+    background: #107653;
+}
+
+/* =================================
+   DONOR DASHBOARD
+================================= */
+
+.donor-dashboard {
+    min-height: 75vh;
+    padding: 50px 7%;
+    background-color: #f8faf9;
+}
+
+.donor-welcome {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.donor-welcome h1 {
+    color: #183b32;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.donor-welcome p {
+    color: #555;
+    margin-bottom: 10px;
+    line-height: 1.7;
+}
+
+.donor-dashboard .dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.donor-dashboard .dashboard-card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+    text-align: center;
+}
+
+.donor-dashboard .dashboard-card h3 {
+    color: #15966c;
+    margin-bottom: 15px;
+}
+
+.donor-dashboard .dashboard-card p {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.donor-dashboard .dashboard-card a,
+.donor-dashboard .dashboard-actions a {
+    display: inline-block;
+    background: #15966c;
+    color: white;
+    text-decoration: none;
+    padding: 11px 20px;
+    border-radius: 5px;
+    margin: 5px;
+}
+
+.donor-dashboard .dashboard-card a:hover,
+.donor-dashboard .dashboard-actions a:hover {
+    background: #183b32;
+}
+
+.donor-dashboard .dashboard-actions {
+    text-align: center;
+    margin: 50px auto 20px;
+}
+
+.donor-dashboard .dashboard-actions h2 {
+    color: #183b32;
+    margin-bottom: 20px;
+}
+
+/* =================================
+   ADMIN DASHBOARD
+================================= */
+
+.admin-dashboard {
+    min-height: 75vh;
+    padding: 55px 7%;
+    background-color: #f8faf9;
+}
+
+.admin-welcome {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.admin-welcome h1 {
+    color: #183b32;
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.admin-welcome p {
+    color: #555;
+    margin-bottom: 8px;
+}
+
+.admin-dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.admin-stat-card {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    border-bottom: 4px solid #15966c;
+    transition: transform 0.3s ease;
+}
+
+.admin-stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.admin-stat-card h3 {
+    color: #183b32;
+    font-size: 17px;
+}
+
+.admin-stat-card p {
+    color: #15966c;
+    font-size: 32px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.admin-actions {
+    max-width: 1150px;
+    margin: 50px auto 20px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+    text-align: center;
+}
+
+.admin-actions h2 {
+    color: #183b32;
+    margin-bottom: 10px;
+}
+
+.admin-actions > p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.admin-action-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.admin-action-links a {
+    display: inline-block;
+    background-color: #15966c;
+    color: white;
+    text-decoration: none;
+    padding: 13px 22px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.admin-action-links a:hover {
+    background-color: #183b32;
+}
+
+/* =================================
+   DONATION SUCCESS
+================================= */
+
+.donation-success a.main-btn,
+.donation-success a.main-btn:link,
+.donation-success a.main-btn:visited,
+.donation-success a.main-btn:hover,
+.donation-success a.main-btn:active {
+    color: #ffffff !important;
+    text-decoration: none;
+}
+
+/* =================================
+   DONOR DONATION HISTORY
+================================= */
+
+.donation-history {
+    max-width: 1100px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.donation-history h2 {
+    color: #183b32;
+    margin-bottom: 25px;
+}
+
+.donation-table-container {
+    overflow-x: auto;
+}
+
+.donation-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin: 20px auto;
+}
+
+.donation-table th,
+.donation-table td {
+    padding: 15px;
+    border: 1px solid #dfe7ed;
+    text-align: left;
+}
+
+.donation-table th {
+    background: #15966c;
+    color: white;
+}
+
+.donation-table tr:nth-child(even) {
+    background: #f8faf9;
+}
+
+.donation-history .main-btn {
+    display: inline-block;
+    background: #15966c;
+    color: white;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/* =================================
+   PROFILE BUTTONS
+================================= */
+
+.profile-details ~ .main-btn,
+.form-card a.main-btn {
+    background-color: #15966c;
+    color: #ffffff !important;
+    text-decoration: none;
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 6px;
+}
+
+.form-card a.main-btn:hover {
+    background-color: #183b32;
+    color: #ffffff !important;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 900px) {
+
+    .campaign-container,
+    .campaign-page .campaign-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .details-container {
+        gap: 25px;
+    }
+
+    .admin-dashboard-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+
+    .details-container {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .details-image img {
+        height: 250px;
+    }
+
+    .details-content h1 {
+        font-size: 25px;
+    }
+
+    .about-values,
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about-hero h1,
+    .contact-heading h1 {
+        font-size: 28px;
+    }
+
+    .dashboard-container {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-welcome h1 {
+        font-size: 27px;
+    }
+
+    .donor-dashboard .dashboard-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .donor-welcome h1 {
+        font-size: 26px;
+    }
+
+    .donation-table th,
+    .donation-table td {
+        padding: 10px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        padding: 15px 5%;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .nav-buttons {
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .campaign-container,
+    .campaign-page .campaign-container {
+        grid-template-columns: 1fr;
+    }
+
+    .campaign-tools {
+        flex-direction: column;
+    }
+
+    .campaign-banner h1 {
+        font-size: 29px;
+    }
+
+    .details-amounts {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .admin-dashboard {
+        padding: 35px 5%;
+    }
+
+    .admin-dashboard-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-welcome h1 {
+        font-size: 27px;
+    }
+
+    .admin-actions {
+        padding: 20px;
+    }
+
+    .admin-action-links {
+        flex-direction: column;
+    }
+
+    .admin-action-links a {
+        width: 100%;
+    }
+}
+
+/* =================================
+   MANAGE USERS PAGE
+================================= */
+
+.manage-users-page {
+    min-height: 75vh;
+    padding: 55px 7%;
+    background-color: #f8faf9;
+    text-align: center;
+}
+
+.manage-users-page h1 {
+    color: #183b32;
+    margin-bottom: 10px;
+    font-size: 32px;
+}
+
+.manage-users-description {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.users-table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.users-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.users-table th,
+.users-table td {
+    padding: 16px;
+    border-bottom: 1px solid #e1e9e5;
+    text-align: left;
+}
+
+.users-table th {
+    background-color: #183b32;
+    color: white;
+}
+
+.users-table tr:hover {
+    background-color: #f1f7f4;
+}
+
+.user-role {
+    display: inline-block;
+    background-color: #e3f5ec;
+    color: #15966c;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.users-back-btn {
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    .manage-users-page {
+        padding: 35px 5%;
+    }
+
+    .users-table th,
+    .users-table td {
+        padding: 10px;
+        font-size: 13px;
+    }
+}
+
+/* =================================
+   MANAGE CHARITIES PAGE
+================================= */
+
+.manage-charities-page {
+    min-height: 75vh;
+    padding: 55px 7%;
+    background-color: #f8faf9;
+    text-align: center;
+}
+
+.manage-charities-page h1 {
+    color: #183b32;
+    margin-bottom: 10px;
+    font-size: 32px;
+}
+
+.manage-charities-description {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.charities-table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.charities-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.charities-table th,
+.charities-table td {
+    padding: 16px;
+    border-bottom: 1px solid #e1e9e5;
+    text-align: left;
+}
+
+.charities-table th {
+    background-color: #183b32;
+    color: white;
+}
+
+.charities-table tr:hover {
+    background-color: #f1f7f4;
+}
+
+.charities-back-btn {
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    .manage-charities-page {
+        padding: 35px 5%;
+    }
+
+    .charities-table th,
+    .charities-table td {
+        padding: 10px;
+        font-size: 13px;
+    }
+}
+
+/* =================================
+   MANAGE CAMPAIGNS PAGE
+================================= */
+
+.manage-campaigns-page {
+    min-height: 75vh;
+    padding: 55px 5%;
+    background-color: #f8faf9;
+    text-align: center;
+}
+
+.manage-campaigns-page h1 {
+    color: #183b32;
+    margin-bottom: 10px;
+    font-size: 32px;
+}
+
+.manage-campaigns-description {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.campaigns-table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.admin-campaigns-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 850px;
+}
+
+.admin-campaigns-table th,
+.admin-campaigns-table td {
+    padding: 16px;
+    border-bottom: 1px solid #e1e9e5;
+    text-align: left;
+}
+
+.admin-campaigns-table th {
+    background-color: #183b32;
+    color: white;
+}
+
+.admin-campaigns-table tr:hover {
+    background-color: #f1f7f4;
+}
+
+.campaigns-back-btn {
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    .manage-campaigns-page {
+        padding: 35px 5%;
+    }
+
+    .admin-campaigns-table th,
+    .admin-campaigns-table td {
+        padding: 10px;
+        font-size: 13px;
+    }
+}
+
+/* =================================
+   VIEW DONATIONS PAGE
+================================= */
+
+.view-donations-page {
+    min-height: 75vh;
+    padding: 55px 5%;
+    background-color: #f8faf9;
+    text-align: center;
+}
+
+.view-donations-page h1 {
+    color: #183b32;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.donations-description {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.donations-summary {
+    max-width: 650px;
+    margin: 0 auto 35px;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.donations-summary h3 {
+    color: #183b32;
+    margin-bottom: 8px;
+}
+
+.donations-summary p {
+    color: #15966c;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.donations-summary p:last-child {
+    margin-bottom: 0;
+}
+
+.admin-donations-table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.admin-donations-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+.admin-donations-table th,
+.admin-donations-table td {
+    padding: 16px;
+    border-bottom: 1px solid #e1e9e5;
+    text-align: left;
+}
+
+.admin-donations-table th {
+    background-color: #183b32;
+    color: white;
+}
+
+.admin-donations-table tr:hover {
+    background-color: #f1f7f4;
+}
+
+.donations-back-btn {
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+
+    .view-donations-page {
+        padding: 35px 5%;
+    }
+
+    .admin-donations-table th,
+    .admin-donations-table td {
+        padding: 10px;
+        font-size: 13px;
+    }
+}
+
+/* =================================
+   VIEW CONTACT MESSAGES PAGE
+================================= */
+
+.view-messages-page {
+    min-height: 75vh;
+    padding: 55px 5%;
+    background-color: #f8faf9;
+    text-align: center;
+}
+
+.view-messages-page h1 {
+    color: #183b32;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.messages-description {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.messages-table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.messages-table {
+    width: 100%;
+    min-width: 950px;
+    border-collapse: collapse;
+}
+
+.messages-table th,
+.messages-table td {
+    padding: 16px;
+    border-bottom: 1px solid #e1e9e5;
+    text-align: left;
+    vertical-align: top;
+}
+
+.messages-table th {
+    background-color: #183b32;
+    color: white;
+}
+
+.messages-table tr:hover {
+    background-color: #f1f7f4;
+}
+
+.message-content {
+    min-width: 250px;
+    max-width: 350px;
+    white-space: normal;
+    line-height: 1.7;
+}
+
+.messages-back-btn {
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+
+    .view-messages-page {
+        padding: 35px 5%;
+    }
+
+    .messages-table th,
+    .messages-table td {
+        padding: 10px;
+        font-size: 13px;
+    }
+}
+
+/* =================================
+   ADMINISTRATOR DASHBOARD
+================================= */
+
+.admin-dashboard {
+    min-height: 75vh;
+    padding: 55px 7%;
+    background-color: #f8faf9;
+}
+
+/* Welcome section */
+.admin-welcome {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.admin-welcome h1 {
+    color: #183b32;
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.admin-welcome p {
+    color: #666;
+    margin-bottom: 8px;
+    line-height: 1.7;
+}
+
+/* Statistics cards */
+.admin-dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.admin-stat-card {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+    border-bottom: 4px solid #15966c;
+    transition: transform 0.3s ease;
+}
+
+.admin-stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.admin-stat-card h3 {
+    color: #183b32;
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.admin-stat-card p {
+    color: #15966c;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.admin-stat-card .admin-amount {
+    font-size: 21px;
+}
+
+/* Administration activities */
+.admin-actions {
+    max-width: 1100px;
+    margin: 55px auto 20px;
+    padding: 35px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
+
+.admin-actions h2 {
+    color: #183b32;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.admin-actions > p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.admin-action-links {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.admin-action-links a {
+    display: block;
+    padding: 16px 12px;
+    background-color: #15966c;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.admin-action-links a:hover {
+    background-color: #183b32;
+    transform: translateY(-3px);
+}
+
+/* Responsive design */
+@media (max-width: 900px) {
+
+    .admin-dashboard-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .admin-action-links {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .admin-dashboard {
+        padding: 35px 5%;
+    }
+
+    .admin-dashboard-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-action-links {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-welcome h1 {
+        font-size: 27px;
+    }
+
+    .admin-actions {
+        padding: 25px 15px;
+    }
+
+}
+
+/* USER MANAGEMENT ACTIONS */
+
+.user-actions {
+    white-space: nowrap;
+    text-align: center;
+}
+
+.user-actions button {
+    padding: 9px 16px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-family: "Bookman Old Style", serif;
+    cursor: pointer;
+    margin: 3px;
+    transition: 0.3s;
+}
+
+/* Blue Edit Button */
+.edit-user-btn {
+    background-color: #2878c8;
+}
+
+.edit-user-btn:hover {
+    background-color: #185b9c;
+}
+
+/* Red Delete Button */
+.delete-user-btn {
+    background-color: #d94343;
+}
+
+.delete-user-btn:hover {
+    background-color: #ae2929;
+}
+
+.delete-user-form {
+    display: inline;
+}
+
+.protected-admin {
+    color: #15966c;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* EDIT USER FORM */
+
+.edit-user-section {
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.edit-user-section h2 {
+    color: #183b32;
+    margin-bottom: 20px;
+}
+
+.edit-user-section label {
+    display: block;
+    margin: 12px 0 6px;
+}
+
+.edit-user-section input {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #dfe7e3;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.save-user-btn,
+.cancel-edit-btn {
+    padding: 10px 16px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    font-family: "Bookman Old Style", serif;
+}
+
+.save-user-btn {
+    background-color: #15966c;
+}
+
+.save-user-btn:hover {
+    background-color: #10734f;
+}
+
+.cancel-edit-btn {
+    background-color: #777777;
+}
+
+.cancel-edit-btn:hover {
+    background-color: #555555;
+}
+
+.user-action-message {
+    text-align: center;
+    padding: 12px;
+    margin: 20px 0;
+    background-color: #e5f7ed;
+    color: #176b45;
+    border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+    .user-actions {
+        white-space: normal;
+    }
+}
+
+/* CAMPAIGN MANAGEMENT ACTION BUTTONS */
+
+.campaign-actions {
+    min-width: 190px;
+    text-align: center;
+}
+
+.campaign-actions form {
+    display: inline-block;
+    margin: 3px;
+}
+
+.campaign-actions button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-family: "Bookman Old Style", serif;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.campaign-actions button:hover {
+    opacity: 0.85;
+    transform: translateY(-1px);
+}
+
+/* Approve - Green */
+.approve-campaign-btn {
+    background-color: #15966c;
+}
+
+/* Reject - Orange */
+.reject-campaign-btn {
+    background-color: #e69b28;
+}
+
+/* Edit - Blue */
+.edit-campaign-btn {
+    background-color: #2878c8;
+}
+
+/* Delete - Red */
+.delete-campaign-btn {
+    background-color: #d94343;
+}
+
+/* Campaign Status */
+.campaign-status {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 5px;
+    background-color: #e5f7ed;
+    color: #176b45;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+/* Edit Campaign Form */
+.edit-campaign-section {
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.edit-campaign-section h2 {
+    color: #183b32;
+    margin-bottom: 20px;
+}
+
+.edit-campaign-section label {
+    display: block;
+    margin: 12px 0 6px;
+}
+
+.edit-campaign-section input {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #dfe7e3;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.save-campaign-btn,
+.cancel-campaign-btn {
+    padding: 10px 16px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    font-family: "Bookman Old Style", serif;
+}
+
+.save-campaign-btn {
+    background-color: #15966c;
+}
+
+.cancel-campaign-btn {
+    background-color: #777777;
+}
+
+.campaign-action-message {
+    text-align: center;
+    padding: 12px;
+    margin: 20px 0;
+    background-color: #e5f7ed;
+    color: #176b45;
+    border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+    .campaign-actions {
+        min-width: 150px;
+    }
+}
+
+/* Charity Management Forms */
+
+.charity-form-section {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.charity-form-section h2 {
+    color: #183b32;
+    margin-bottom: 20px;
+}
+
+.charity-form-section label {
+    display: block;
+    margin: 12px 0 6px;
+}
+
+.charity-form-section input,
+.charity-form-section select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #dfe7e3;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: "Bookman Old Style", serif;
+}
+
+.add-charity-btn {
+    display: inline-block;
+    padding: 11px 18px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 5px;
+    background: #15966c;
+    color: white;
+    cursor: pointer;
+    font-family: "Bookman Old Style", serif;
+}
+
+.add-charity-btn:hover {
+    background: #107653;
+}
+
+.cancel-charity-btn {
+    display: inline-block;
+    padding: 10px 16px;
+    margin-top: 18px;
+    background: #777;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.charity-actions {
+    white-space: nowrap;
+}
+
+.charity-actions form {
+    display: inline;
+}
+
+.edit-charity-btn,
+.delete-charity-btn {
+    display: inline-block;
+    padding: 9px 14px;
+    margin: 3px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+    font-family: "Bookman Old Style", serif;
+}
+
+.edit-charity-btn {
+    background: #2878c8;
+}
+
+.edit-charity-btn:hover {
+    background: #185b9c;
+}
+
+.delete-charity-btn {
+    background: #d94343;
+}
+
+.delete-charity-btn:hover {
+    background: #ae2929;
+}
+
+.charity-message {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 12px;
+    background: #e5f7ed;
+    color: #176b45;
+    border-radius: 6px;
+    text-align: center;
+}
+
+/* ==============================
+   CHARITY DASHBOARD
+============================== */
+
+.dashboard-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.dashboard-container > h1 {
+    color: #183b32;
+    margin-bottom: 15px;
+}
+
+.dashboard-container > p {
+    line-height: 1.7;
+    color: #555;
+}
+
+/* Dashboard cards */
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin: 35px 0;
+}
+
+.dashboard-card {
+    background: #ffffff;
+    padding: 28px 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    border-bottom: 4px solid #15966c;
+}
+
+.dashboard-card h3 {
+    color: #183b32;
+    margin-bottom: 15px;
+}
+
+.dashboard-card p {
+    color: #15966c;
+    font-size: 25px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.dashboard-card span {
+    color: #666;
+    font-size: 14px;
+}
+
+/* Charity activities */
+
+.dashboard-actions {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    margin: 35px 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.dashboard-actions h2 {
+    color: #183b32;
+    margin-bottom: 22px;
+}
+
+.dashboard-actions a {
+    display: inline-block;
+    background: #15966c;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 13px 22px;
+    border-radius: 7px;
+    margin: 8px 10px 8px 0;
+    transition: 0.3s ease;
+}
+
+.dashboard-actions a:hover {
+    background: #183b32;
+}
+
+/* Fundraising progress */
+
+.dashboard-progress {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    margin: 35px 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.dashboard-progress h2 {
+    color: #183b32;
+    margin-bottom: 20px;
+}
+
+.dashboard-progress p {
+    color: #555;
+    margin: 12px 0;
+}
+
+.dashboard-progress strong {
+    color: #15966c;
+}
+
+.dashboard-progress progress {
+    width: 100%;
+    height: 18px;
+    margin-top: 15px;
+    accent-color: #15966c;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+
+    .dashboard-container {
+        width: 95%;
+        padding: 10px;
+    }
+
+    .dashboard-actions a {
+        display: block;
+        text-align: center;
+        margin: 12px 0;
+    }
+
+    .dashboard-card {
+        padding: 22px 15px;
+    }
+}
+
+/* ==============================
+   CREATE CAMPAIGN PAGE
+============================== */
+
+.form-card select,
+.form-card input[type="date"],
+.form-card input[type="number"],
+.form-card input[type="text"] {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d5dfda;
+    border-radius: 7px;
+    font-family: "Bookman Old Style", "URW Bookman", serif;
+    font-size: 15px;
+    box-sizing: border-box;
+    margin-top: 8px;
+}
+
+.form-card select:focus,
+.form-card input:focus {
+    outline: none;
+    border-color: #15966c;
+    box-shadow: 0 0 5px rgba(21, 150, 108, 0.2);
+}
+
+.form-card .form-group {
+    margin-bottom: 22px;
+}
+
+.form-card .form-group label {
+    display: block;
+    color: #183b32;
+    font-weight: bold;
+}
+
+.form-card button {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    font-family: "Bookman Old Style", "URW Bookman", serif;
+}
+
+.campaign-error,
+.campaign-success {
+    padding: 12px 16px;
+    border-radius: 7px;
+    margin: 20px 0;
+}
+
+.campaign-error {
+    background: #fff0f0;
+    color: #a52222;
+    border: 1px solid #e8bcbc;
+}
+
+.campaign-success {
+    background: #e9f8f0;
+    color: #176b48;
+    border: 1px solid #b5dfc8;
+}
+
+.back-dashboard {
+    margin-top: 22px;
+    text-align: center;
+}
+
+.back-dashboard a {
+    color: #15966c;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-dashboard a:hover {
+    text-decoration: underline;
+}
+
+/* ==============================
+   MANAGE CAMPAIGNS PAGE
+============================== */
+
+.my-campaigns-container {
+    width: 92%;
+    max-width: 1200px;
+    margin: 45px auto;
+    min-height: 450px;
+}
+
+.my-campaigns-container h1 {
+    color: #183b32;
+    margin-bottom: 12px;
+}
+
+.my-campaigns-container > p {
+    color: #555;
+    line-height: 1.7;
+}
+
+.campaign-page-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.campaign-create-btn,
+.campaign-back-btn {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.campaign-create-btn {
+    background: #15966c;
+    color: white;
+}
+
+.campaign-create-btn:hover {
+    background: #183b32;
+}
+
+.campaign-back-btn {
+    background: #e8f4ef;
+    color: #183b32;
+}
+
+.campaign-back-btn:hover {
+    background: #d2e9df;
+}
+
+.campaign-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    margin-top: 25px;
+}
+
+.my-campaigns-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+.my-campaigns-table th,
+.my-campaigns-table td {
+    padding: 16px;
+    text-align: left;
+    border-bottom: 1px solid #e5ebe7;
+}
+
+.my-campaigns-table th {
+    background: #183b32;
+    color: white;
+}
+
+.my-campaigns-table tbody tr:hover {
+    background: #f2f8f5;
+}
+
+.my-campaigns-table td {
+    color: #444;
+}
+
+.campaign-status {
+    display: inline-block;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.status-pending {
+    background: #fff2cc;
+    color: #856404;
+}
+
+.status-approved {
+    background: #d8f3e5;
+    color: #176b48;
+}
+
+.status-rejected {
+    background: #fbe0e0;
+    color: #a52222;
+}
+
+.no-campaigns {
+    background: white;
+    padding: 40px 20px;
+    margin-top: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.no-campaigns h2 {
+    color: #183b32;
+}
+
+.no-campaigns p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+@media (max-width: 600px) {
+    .my-campaigns-container {
+        width: 95%;
+    }
+
+    .campaign-page-actions {
+        flex-direction: column;
+    }
+
+    .campaign-page-actions a {
+        text-align: center;
+    }
+}
+
+/* ==============================
+   CHARITY DONATIONS PAGE
+============================== */
+
+.charity-donations-container {
+    width: 92%;
+    max-width: 1200px;
+    margin: 45px auto;
+    min-height: 450px;
+}
+
+.charity-donations-container h1,
+.donation-history h2 {
+    color: #183b32;
+}
+
+.charity-donations-container > p {
+    color: #555;
+    line-height: 1.7;
+}
+
+.donation-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.donation-summary-card {
+    background: #ffffff;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    border-bottom: 4px solid #15966c;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+.donation-summary-card h3 {
+    color: #183b32;
+}
+
+.donation-summary-card p {
+    color: #15966c;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.donation-history {
+    margin-top: 40px;
+}
+
+.donation-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+.charity-donations-table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+}
+
+.charity-donations-table th,
+.charity-donations-table td {
+    padding: 16px;
+    text-align: left;
+    border-bottom: 1px solid #e5ebe7;
+}
+
+.charity-donations-table th {
+    background: #183b32;
+    color: white;
+}
+
+.charity-donations-table td {
+    color: #444;
+}
+
+.charity-donations-table tbody tr:hover {
+    background: #f2f8f5;
+}
+
+.no-donations {
+    background: white;
+    padding: 35px 20px;
+    margin-top: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.no-donations h3 {
+    color: #183b32;
+}
+
+.no-donations p {
+    color: #666;
+}
+
+.donation-back {
+    margin-top: 25px;
+}
+
+.donation-back a {
+    display: inline-block;
+    padding: 13px 22px;
+    background: #15966c;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+}
+
+.donation-back a:hover {
+    background: #183b32;
+}
+
+@media (max-width: 600px) {
+    .charity-donations-container {
+        width: 95%;
+    }
+}
+
+
+
+/* Charity verification */
+.verification-approved,
+.verification-pending {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.verification-approved {
+    background: #d8f5e5;
+    color: #176b42;
+}
+
+.verification-pending {
+    background: #fff0d6;
+    color: #946200;
+}
+
+.verify-charity-btn,
+.reject-verification-btn {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+.verify-charity-btn {
+    background: #15966c;
+    color: white;
+}
+
+.reject-verification-btn {
+    background: #c0392b;
+    color: white;
+}
+
+.verify-charity-btn:hover {
+    background: #117653;
+}
+
+.reject-verification-btn:hover {
+    background: #962d22;
+}
+
+/* Campaign Updates Page */
+
+.dashboard-container form {
+    max-width: 750px;
+    margin: 25px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard-container form label {
+    display: block;
+    margin: 18px 0 8px;
+    color: #183b32;
+    font-weight: 600;
+}
+
+.dashboard-container form input,
+.dashboard-container form select,
+.dashboard-container form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d5e2dc;
+    border-radius: 7px;
+    font-family: "Bookman Old Style", "URW Bookman", serif;
+    font-size: 15px;
+    background: #f8faf9;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.dashboard-container form input:focus,
+.dashboard-container form select:focus,
+.dashboard-container form textarea:focus {
+    border-color: #15966c;
+    box-shadow: 0 0 5px rgba(21, 150, 108, 0.2);
+}
+
+.dashboard-container form textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+.dashboard-container form button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 13px 25px;
+    background: #15966c;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.dashboard-container form button:hover {
+    background: #117653;
+}
+
+.success-message {
+    padding: 12px;
+    background: #d8f5e5;
+    color: #176b42;
+    border-radius: 6px;
+}
+
+.error-message {
+    padding: 12px;
+    background: #fde2e2;
+    color: #a12626;
+    border-radius: 6px;
+}
+
+/* Published campaign updates */
+
+.dashboard-progress .dashboard-card {
+    margin: 20px 0;
+    padding: 25px;
+    background: white;
+    border-left: 5px solid #15966c;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.dashboard-progress .dashboard-card h3 {
+    color: #183b32;
+}
+
+/* Professional Published Campaign Updates */
+
+.dashboard-progress {
+    margin-top: 40px;
+    padding: 30px;
+    background: #f8faf9;
+    border-radius: 12px;
+}
+
+.dashboard-progress h2 {
+    color: #183b32;
+    font-size: 25px;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #e2eee8;
+}
+
+.dashboard-progress .dashboard-card {
+    position: relative;
+    margin: 20px 0;
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid #e3ece7;
+    border-left: 5px solid #15966c;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(24, 59, 50, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dashboard-progress .dashboard-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(24, 59, 50, 0.10);
+}
+
+.dashboard-progress .dashboard-card h3 {
+    color: #183b32;
+    font-size: 20px;
+    margin: 0 0 18px;
+}
+
+.dashboard-progress .dashboard-card p {
+    color: #53645d;
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 12px 0;
+}
+
+.dashboard-progress .dashboard-card p strong {
+    color: #183b32;
+}
+
+.dashboard-progress .dashboard-card small {
+    display: block;
+    margin-top: 22px;
+    padding-top: 15px;
+    border-top: 1px solid #edf1ee;
+    color: #15966c;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Spacious Professional Published Updates */
+
+.dashboard-progress {
+    width: 100%;
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 40px;
+    background: #f4f8f6;
+    border-radius: 14px;
+    box-sizing: border-box;
+}
+
+.dashboard-progress h2 {
+    font-size: 28px;
+    margin-bottom: 35px;
+    color: #183b32;
+}
+
+.dashboard-progress .dashboard-card {
+    width: 100%;
+    min-height: 260px;
+    box-sizing: border-box;
+    padding: 40px;
+    margin: 30px 0;
+    background: #ffffff;
+    border: 1px solid #e1ebe5;
+    border-left: 7px solid #15966c;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(24, 59, 50, 0.08);
+}
+
+.dashboard-progress .dashboard-card h3 {
+    font-size: 25px;
+    margin-bottom: 25px;
+    color: #183b32;
+}
+
+.dashboard-progress .dashboard-card p {
+    font-size: 17px;
+    line-height: 2;
+    margin: 20px 0;
+    color: #52645b;
+}
+
+.dashboard-progress .dashboard-card small {
+    display: block;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #e5eee9;
+    font-size: 14px;
+    color: #15966c;
+}
+
+@media (max-width: 768px) {
+    .dashboard-progress {
+        padding: 20px;
+    }
+
+    .dashboard-progress .dashboard-card {
+        padding: 22px;
+        min-height: auto;
+    }
+}
+
+/* Published Updates - Content Fit Design */
+
+.dashboard-progress {
+    width: 100%;
+    max-width: 100%;
+    margin: 35px 0;
+    padding: 25px;
+    background: #f8faf9;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+.dashboard-progress .dashboard-card {
+    width: fit-content;
+    max-width: 100%;
+    min-height: unset;
+    height: auto;
+    margin: 20px 0;
+    padding: 25px 30px;
+    box-sizing: border-box;
+    background: #ffffff;
+    border: 1px solid #e2ebe5;
+    border-left: 5px solid #15966c;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-progress .dashboard-card h3 {
+    font-size: 21px;
+    margin: 0 0 15px;
+    color: #183b32;
+}
+
+.dashboard-progress .dashboard-card p {
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 10px 0;
+    color: #52645b;
+}
+
+.dashboard-progress .dashboard-card small {
+    display: block;
+    margin-top: 18px;
+    padding-top: 12px;
+    border-top: 1px solid #e5eee9;
+    color: #15966c;
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .dashboard-progress .dashboard-card {
+        width: 100%;
+        padding: 20px;
+    }
+}
+
+/* =================================
+   HOPEFUND REPORTS - TABLE DESIGN
+================================= */
+
+.report-container {
+    width: 94%;
+    max-width: 1400px;
+    margin: 40px auto;
+}
+
+.report-summary {
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.report-box {
+    padding: 25px;
+    min-height: 120px;
+}
+
+.report-box h3 {
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.report-box p {
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.report-table {
+    width: 100%;
+    margin-top: 30px;
+    padding: 25px;
+    overflow-x: auto;
+    border-radius: 10px;
+}
+
+.report-table h2 {
+    margin-bottom: 22px;
+}
+
+.report-table table {
+    width: 100%;
+    min-width: 1100px;
+    border-collapse: collapse;
+    table-layout: auto;
+}
+
+.report-table th,
+.report-table td {
+    padding: 18px 16px;
+    text-align: left;
+    vertical-align: middle;
+    line-height: 1.7;
+    border-bottom: 1px solid #dfe7e3;
+}
+
+.report-table th {
+    background: #183b32;
+    color: white;
+    white-space: nowrap;
+}
+
+.report-table td {
+    background: #ffffff;
+    overflow-wrap: break-word;
+}
+
+.report-table tbody tr:nth-child(even) td {
+    background: #f3f8f5;
+}
+
+.report-table tbody tr:hover td {
+    background: #e8f5ee;
+}
+
+.report-actions {
+    gap: 18px;
+    margin: 30px 0;
+}
+
+.report-actions a,
+.report-actions button {
+    padding: 14px 24px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .report-container {
+        width: 96%;
+        margin: 20px auto;
+    }
+
+    .report-table {
+        padding: 12px;
+    }
+
+    .report-table th,
+    .report-table td {
+        padding: 14px 12px;
+    }
+}
+
+.campaign-admin-image {
+    width: 90px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.campaign-admin-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+}
+
+.campaign-admin-actions form {
+    margin: 0;
+}
+
+#campaign-edit-section {
+    margin-top: 30px;
+    padding: 25px;
+    background: #ffffff;
+    border: 1px solid #dfe7e2;
+    border-radius: 10px;
+}
+
+.campaign-edit-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 550px;
+}
+
+.campaign-edit-form input {
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.campaign-edit-form button {
+    padding: 12px;
+    background: #15966c;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.campaign-edit-form button:hover {
+    background: #183b32;
+}
+
+/* ===== ADMIN CAMPAIGN PAGE NAVIGATION FIX ===== */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 15px 5%;
+}
+
+.navbar .logo {
+    margin: 0;
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li a {
+    display: inline-block;
+    padding: 10px 13px;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+.navbar ul li a:hover {
+    background: #15966c;
+    color: white;
+}
+
+/* ===== CAMPAIGN ACTION BUTTONS ===== */
+
+.campaign-admin-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 7px;
+}
+
+.campaign-admin-actions form {
+    margin: 0;
+}
+
+.campaign-admin-actions button,
+.campaign-edit-form button {
+    border: none;
+    padding: 9px 15px;
+    border-radius: 6px;
+    background: #15966c;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.campaign-admin-actions button:hover,
+.campaign-edit-form button:hover {
+    background: #183b32;
+}
+
+/* ===== EDIT FORM ===== */
+
+#campaign-edit-section {
+    margin-top: 30px;
+    padding: 25px;
+    background: white;
+    border: 1px solid #dfe7e2;
+    border-radius: 10px;
+}
+
+.campaign-edit-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 550px;
+}
+
+.campaign-edit-form label {
+    font-weight: bold;
+    color: #183b32;
+}
+
+.campaign-edit-form input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 11px;
+    border: 1px solid #dfe7e2;
+    border-radius: 6px;
+}
+
+.campaign-edit-form button {
+    width: fit-content;
+    min-width: 130px;
+}
+
+.campaign-edit-form button[type="button"] {
+    background: #666;
+}
+
+.campaign-edit-form button[type="button"]:hover {
+    background: #444;
+}
+
+/* ===== CAMPAIGN TABLE ===== */
+
+.campaign-admin-image {
+    width: 90px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar ul {
+        justify-content: flex-start;
+    }
+
+    .campaign-admin-actions {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+/* ADMIN DASHBOARD BACKGROUND IMAGE */
+body.admin-dashboard-page {
+    background-image:
+        linear-gradient(rgba(12, 35, 28, 0.55), rgba(12, 35, 28, 0.65)),
+        url("../images/admin-background.jpg") !important;
+
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+}
+
+/* Allow the background image to show through the dashboard */
+body.admin-dashboard-page .admin-dashboard {
+    background-color: transparent !important;
+    background-image: none !important;
+}
+/* MAKE ADMIN WELCOME TEXT VISIBLE */
+body.admin-dashboard-page .admin-welcome {
+    color: #ffffff !important;
+    background: rgba(0, 0, 0, 0.55) !important;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+body.admin-dashboard-page .admin-welcome h1,
+body.admin-dashboard-page .admin-welcome p {
+    color: #ffffff !important;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+}
+
+/* HOPEFUND HOMEPAGE VIDEO BACKGROUND */
+.hero-video-section {
+    position: relative;
+    width: 100%;
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    text-align: center;
+    background: #163c32;
+}
+
+.hero-background-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.hero-video-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    z-index: 1;
+}
+
+.hero-video-section .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    padding: 50px 25px;
+    color: #ffffff;
+}
+
+.hero-video-section .hero-content h1 {
+    color: #ffffff;
+    font-size: 42px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+}
+
+.hero-video-section .hero-content p {
+    color: #ffffff;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+@media (max-width: 768px) {
+    .hero-video-section {
+        min-height: 420px;
+    }
+
+    .hero-video-section .hero-content h1 {
+        font-size: 29px;
+    }
+
+    .hero-video-section .hero-content p {
+        font-size: 16px;
+    }
+}
+
+/* DONOR DASHBOARD BACKGROUND */
+body.donor-dashboard-page {
+    background-image:
+        linear-gradient(rgba(12, 35, 28, 0.55), rgba(12, 35, 28, 0.65)),
+        url("../images/donor-background.jpg") !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+}
+
+body.donor-dashboard-page .donor-dashboard {
+    background-color: transparent !important;
+    background-image: none !important;
+}
+
+/* DONOR WELCOME TEXT */
+body.donor-dashboard-page .donor-welcome {
+    color: #ffffff !important;
+    background: rgba(0, 0, 0, 0.55);
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+body.donor-dashboard-page .donor-welcome h1,
+body.donor-dashboard-page .donor-welcome p {
+    color: #ffffff !important;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+}
+
+/* CHARITY DASHBOARD BACKGROUND */
+body.charity-dashboard-page {
+    background-image:
+        linear-gradient(rgba(12, 35, 28, 0.55), rgba(12, 35, 28, 0.65)),
+        url("../images/charity-background.jpg") !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+}
+
+body.charity-dashboard-page .dashboard-container {
+    background: transparent !important;
+}
+
+/* CHARITY WELCOME SECTION */
+body.charity-dashboard-page .charity-welcome {
+    color: #ffffff !important;
+    background: rgba(0, 0, 0, 0.55);
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+body.charity-dashboard-page .charity-welcome h1,
+body.charity-dashboard-page .charity-welcome p {
+    color: #ffffff !important;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+}
+
+/* HOPEFUND HOMEPAGE VIDEO */
+.hero-video-section {
+    position: relative;
+    width: 100%;
+    min-height: 550px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    text-align: center;
+    background-color: #163c32;
+    isolation: isolate;
+}
+
+.hero-background-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+.hero-video-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    z-index: -1;
+}
+
+.hero-video-section .hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+    padding: 50px 25px;
+    color: white;
+}
+
+.hero-video-section .hero-content h1 {
+    color: white;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero-video-section .hero-content p {
+    color: white;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+@media (max-width: 768px) {
+    .hero-video-section {
+        min-height: 420px;
+    }
+
+    .hero-video-section .hero-content h1 {
+        font-size: 29px;
+    }
+}
